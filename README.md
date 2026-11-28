@@ -2,13 +2,23 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 1.2.8
+## ⬇️ Télécharger la dernière version : Forma Studio 1.3.0
 
-- [Forma.Studio_1.2.8_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.2.8/Forma.Studio_1.2.8_x64-setup.exe)
-- [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.2.8/Forma.Studio_x64_fr-FR.msi)
+- [Forma.Studio_1.3.0_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.3.0/Forma.Studio_1.3.0_x64-setup.exe)
+- [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.3.0/Forma.Studio_x64_fr-FR.msi)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 1.3.0 — 28 novembre 2026
+
+#### Corrections
+
+- Scène 3D visible pendant l'esquisse : sur un plan central ou un plan de construction, un fond plein cachait toute la scène ; sur une face, les objets situés devant le plan disparaissaient, et le thème sombre cachait tout. Les objets affichés restent désormais visibles derrière le dessin, calés sur le plan d'esquisse.
+
+**Téléchargements :** [Forma.Studio_1.3.0_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.3.0/Forma.Studio_1.3.0_x64-setup.exe) · [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.3.0/Forma.Studio_x64_fr-FR.msi)
 
 ---
 
