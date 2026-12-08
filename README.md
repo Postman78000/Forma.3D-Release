@@ -2,13 +2,23 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 1.4.0
+## ⬇️ Télécharger la dernière version : Forma Studio 1.4.1
 
-- [Forma.Studio_1.4.0_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.0/Forma.Studio_1.4.0_x64-setup.exe)
-- [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.0/Forma.Studio_x64_fr-FR.msi)
+- [Forma.Studio_1.4.1_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.1/Forma.Studio_1.4.1_x64-setup.exe)
+- [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.1/Forma.Studio_x64_fr-FR.msi)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 1.4.1 — 8 décembre 2026
+
+#### Évolutions
+
+- Pilotage par une IA étendu : un assistant compatible MCP accède désormais aux volumes, aux retouches, au mode Maillage, aux esquisses contraintes, à l’historique et aux fichiers (ouvrir, enregistrer, importer, exporter). Il fonctionne toujours depuis le dossier des sources du projet, pas avec le seul installateur.
+
+**Téléchargements :** [Forma.Studio_1.4.1_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.1/Forma.Studio_1.4.1_x64-setup.exe) · [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.1/Forma.Studio_x64_fr-FR.msi)
 
 ---
 
