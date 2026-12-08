@@ -2,13 +2,24 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 1.3.0
+## ⬇️ Télécharger la dernière version : Forma Studio 1.3.1
 
-- [Forma.Studio_1.3.0_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.3.0/Forma.Studio_1.3.0_x64-setup.exe)
-- [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.3.0/Forma.Studio_x64_fr-FR.msi)
+- [Forma.Studio_1.3.1_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.3.1/Forma.Studio_1.3.1_x64-setup.exe)
+- [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.3.1/Forma.Studio_x64_fr-FR.msi)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 1.3.1 — 8 décembre 2026
+
+#### Corrections
+
+- Lettre E dans un paramètre : dans le champ de distance du panneau Extrusion, taper un nom de paramètre contenant un « e » (=Hauteur) cochait ou décochait « Pousser / tirer » et la lettre disparaissait du nom. Pendant la saisie d’une expression « = », la touche E écrit désormais la lettre ; hors expression, elle bascule toujours « Pousser / tirer ».
+- Entrée dans le panneau Extrusion : dans les champs du panneau (distance, seconde distance, épaisseur de paroi), la touche Entrée ne faisait rien. Elle valide désormais la commande, comme le ✓ de la saisie flottante ; une valeur impossible reste bloquée.
+
+**Téléchargements :** [Forma.Studio_1.3.1_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.3.1/Forma.Studio_1.3.1_x64-setup.exe) · [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.3.1/Forma.Studio_x64_fr-FR.msi)
 
 ---
 
