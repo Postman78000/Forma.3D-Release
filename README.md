@@ -2,13 +2,23 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 1.4.1
+## ⬇️ Télécharger la dernière version : Forma Studio 1.4.2
 
-- [Forma.Studio_1.4.1_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.1/Forma.Studio_1.4.1_x64-setup.exe)
-- [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.1/Forma.Studio_x64_fr-FR.msi)
+- [Forma.Studio_1.4.2_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.2/Forma.Studio_1.4.2_x64-setup.exe)
+- [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.2/Forma.Studio_x64_fr-FR.msi)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 1.4.2 — 9 décembre 2026
+
+#### Évolutions
+
+- Agent IA proposé à l’installation : l’installateur propose d’installer le serveur MCP et un répertoire de travail contenant l’agent, ses compétences et un Node.js portable. Si vous l’acceptez, Forma Studio démarre avec le serveur disponible et Claude (ou une autre IA) peut le piloter sans rien configurer ni installer d’autre.
+
+**Téléchargements :** [Forma.Studio_1.4.2_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.2/Forma.Studio_1.4.2_x64-setup.exe) · [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.2/Forma.Studio_x64_fr-FR.msi)
 
 ---
 
