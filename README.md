@@ -2,13 +2,22 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 1.4.2
+## ⬇️ Télécharger la dernière version : Forma Studio 1.4.3
 
-- [Forma.Studio_1.4.2_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.2/Forma.Studio_1.4.2_x64-setup.exe)
-- [Forma.Studio_x64_fr-FR.msi](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.2/Forma.Studio_x64_fr-FR.msi)
+- [Forma.Studio_1.4.3_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.3/Forma.Studio_1.4.3_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 1.4.3 — 9 décembre 2026
+
+#### Évolutions
+
+- Arêtes plus fines en mode ombré avec arêtes : les traits des arêtes sont moins épais (environ 0,8 pixel au lieu de 1,25), pour un rendu plus léger des faces. Le mode filaire garde son épaisseur.
+
+**Téléchargements :** [Forma.Studio_1.4.3_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.3/Forma.Studio_1.4.3_x64-setup.exe)
 
 ---
 
