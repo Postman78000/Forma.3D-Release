@@ -2,12 +2,22 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 1.4.3
+## ⬇️ Télécharger la dernière version : Forma Studio 1.4.4
 
-- [Forma.Studio_1.4.3_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.3/Forma.Studio_1.4.3_x64-setup.exe)
+- [Forma.Studio_1.4.4_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.4/Forma.Studio_1.4.4_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 1.4.4 — 9 décembre 2026
+
+#### Évolutions
+
+- L’agent IA se documente sur internet : avant de modéliser un objet réel ou normalisé, l’agent recherche ses dimensions et ses caractéristiques en ligne, vous indique les valeurs retenues et leurs sources, et cite les sources consultées dans son rapport. Vos propres dimensions restent prioritaires.
+
+**Téléchargements :** [Forma.Studio_1.4.4_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.4/Forma.Studio_1.4.4_x64-setup.exe)
 
 ---
 
