@@ -2,12 +2,23 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 1.4.4
+## ⬇️ Télécharger la dernière version : Forma Studio 1.4.5
 
-- [Forma.Studio_1.4.4_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.4/Forma.Studio_1.4.4_x64-setup.exe)
+- [Forma.Studio_1.4.5_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.5/Forma.Studio_1.4.5_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 1.4.5 — 9 décembre 2026
+
+#### Évolutions
+
+- Rotation de la vue sans butée : la rotation autour de la pièce (Maj + clic molette) n’est plus arrêtée à 180° sous la pièce ; vous pouvez continuer à tourner dans tous les sens, la scène se retourne simplement.
+- Captures de l’agent IA en « ombré avec arêtes » : l’agent contrôle son travail dans ce mode d’affichage, plus lisible, et termine son rapport par une section « Problèmes rencontrés » qui décrit les anomalies observées (gravité, étapes, attendu, obtenu).
+
+**Téléchargements :** [Forma.Studio_1.4.5_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.5/Forma.Studio_1.4.5_x64-setup.exe)
 
 ---
 
