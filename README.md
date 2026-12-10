@@ -2,12 +2,23 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 2.0.0
+## ⬇️ Télécharger la dernière version : Forma Studio 2.0.1
 
-- [Forma.Studio_2.0.0_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.0/Forma.Studio_2.0.0_x64-setup.exe)
+- [Forma.Studio_2.0.1_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.1/Forma.Studio_2.0.1_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 2.0.1 — 10 décembre 2026
+
+#### Corrections
+
+- Esquisse ouverte du côté où vous regardez : un plan ou une face vu de dessous (ou par l’arrière) s’ouvre en esquisse sans basculer la caméra en vue de dessus ; le sens de l’esquisse suit votre point de vue, sans miroir.
+- Rotation d’une pièce éloignée de l’origine : l’aperçu pendant la saisie tourne la pièce autour de son centre, comme le résultat validé (il la faisait tourner autour de l’origine) ; la pièce ne saute plus.
+
+**Téléchargements :** [Forma.Studio_2.0.1_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.1/Forma.Studio_2.0.1_x64-setup.exe)
 
 ---
 
