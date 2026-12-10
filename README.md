@@ -2,12 +2,36 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 1.4.5
+## ⬇️ Télécharger la dernière version : Forma Studio 2.0.0
 
-- [Forma.Studio_1.4.5_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v1.4.5/Forma.Studio_1.4.5_x64-setup.exe)
+- [Forma.Studio_2.0.0_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.0/Forma.Studio_2.0.0_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 2.0.0 — 10 décembre 2026
+
+#### Corrections
+
+- Nouvelle esquisse sur une face déjà extrudée : l’esquisse démarre vide ; les contours de la face sont repris en lignes de construction (accrochables, jamais un profil) au lieu d’être mélangés à l’esquisse précédente.
+- Perçage sur un point de construction : un point de référence, par exemple au bout d’une ligne de construction, peut ancrer un perçage une fois l’esquisse validée.
+- Cube de navigation toujours accessible : le panneau d’options (perçage, taraudage…) s’arrête sous le cube au lieu de le recouvrir, et se place à sa gauche dans une fenêtre peu haute.
+- Faces inclinées d’un seul tenant : après un perçage sur une face inclinée, la face et le fond du trou ne sont plus découpés en éclats (numérotation des faces, sélection au clic et retouches de face).
+
+#### Évolutions
+
+- Nouveau noyau de modélisation B-rep (OpenCascade) : les pièces sont calculées avec des surfaces exactes (plans, cylindres, cônes, tores) et non plus comme des maillages de triangles. Les congés, chanfreins, évidages, perçages (taraudages compris), répétitions et miroirs sont plus robustes, et les cercles et arcs de vos esquisses donnent de vraies faces cylindriques.
+- Faces et arêtes exactes : une face plane est une seule face même si elle est découpée, un cercle est une seule arête, et la sélection suit la pièce réelle.
+- Congés et évidages qui suivent vos modifications : après avoir changé une dimension en amont dans l’historique, les arêtes arrondies et les faces ouvertes sont retrouvées par leur origine au lieu de leurs coordonnées.
+- Export STEP en surfaces exactes, avec le nom des corps : le fichier STEP contient de vrais cylindres, cônes et plans (et non des facettes) et chaque corps y porte son nom (pièce nommée, ou assemblage de pièces nommées s’il y en a plusieurs) ; les exports STL et OBJ suivent la précision choisie.
+- Reprise automatique : les fonctions que le nouveau noyau ne calcule pas encore (épaississement d’une surface courbe, déplacer, bomber ou aligner obliquement une face, division de faces, et quelques cas particuliers comme la dépouille d’une face voisine non perpendiculaire) restent calculées par l’ancien moteur, sans rien changer à votre façon de travailler.
+- Centre des polygones accrochable : le centre d’un polygone dessiné avec la commande Polygone est un point d’accrochage (déplacé, tourné ou mis à l’échelle, il suit le polygone) ; il disparaît si vous déformez le contour.
+- Ligne de construction plus facile à trouver : l’outil est directement sous « Ligne » dans le menu Tracés, avec une icône vraiment pointillée et une infobulle explicative.
+- Désinstallation plus propre : le désinstalleur retire la clé de registre du programme mais garde le profil des réglages (sauf case « Supprimer les données de l’application » cochée) ; une mise à jour conserve tout.
+
+**Téléchargements :** [Forma.Studio_2.0.0_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.0/Forma.Studio_2.0.0_x64-setup.exe)
 
 ---
 
