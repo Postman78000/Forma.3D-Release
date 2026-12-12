@@ -2,12 +2,22 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 2.0.4
+## ⬇️ Télécharger la dernière version : Forma Studio 2.0.5
 
-- [Forma.Studio_2.0.4_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.4/Forma.Studio_2.0.4_x64-setup.exe)
+- [Forma.Studio_2.0.5_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.5/Forma.Studio_2.0.5_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 2.0.5 — 12 décembre 2026
+
+#### Évolutions
+
+- Agent IA pour Cursor : l’installateur prépare aussi le sous-agent « forma3d-modeler » et le serveur MCP pour Cursor (.cursor/).
+
+**Téléchargements :** [Forma.Studio_2.0.5_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.5/Forma.Studio_2.0.5_x64-setup.exe)
 
 ---
 
