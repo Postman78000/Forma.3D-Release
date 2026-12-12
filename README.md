@@ -2,12 +2,22 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 2.0.2
+## ⬇️ Télécharger la dernière version : Forma Studio 2.0.3
 
-- [Forma.Studio_2.0.2_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.2/Forma.Studio_2.0.2_x64-setup.exe)
+- [Forma.Studio_2.0.3_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.3/Forma.Studio_2.0.3_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 2.0.3 — 12 décembre 2026
+
+#### Évolutions
+
+- Grille d'esquisse : unités (traits principaux) et dixièmes (traits secondaires) qui suivent le zoom par puissances de 10, comme dans la vue 3D.
+
+**Téléchargements :** [Forma.Studio_2.0.3_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.3/Forma.Studio_2.0.3_x64-setup.exe)
 
 ---
 
