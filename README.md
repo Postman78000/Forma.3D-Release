@@ -2,12 +2,22 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 2.0.6
+## ⬇️ Télécharger la dernière version : Forma Studio 2.0.7
 
-- [Forma.Studio_2.0.6_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.6/Forma.Studio_2.0.6_x64-setup.exe)
+- [Forma.Studio_2.0.7_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.7/Forma.Studio_2.0.7_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 2.0.7 — 12 décembre 2026
+
+#### Évolutions
+
+- Choix des clients IA à l’installation : l’installateur demande quels clients configurer (Claude, GitHub Copilot, Cursor, Codex, Gemini CLI, Mistral Vibe, Grok Build), plusieurs choix possibles, et n’installe que leurs fichiers.
+
+**Téléchargements :** [Forma.Studio_2.0.7_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.7/Forma.Studio_2.0.7_x64-setup.exe)
 
 ---
 
