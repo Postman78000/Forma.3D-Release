@@ -2,12 +2,22 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 2.0.7
+## ⬇️ Télécharger la dernière version : Forma Studio 2.0.8
 
-- [Forma.Studio_2.0.7_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.7/Forma.Studio_2.0.7_x64-setup.exe)
+- [Forma.Studio_2.0.8_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.8/Forma.Studio_2.0.8_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 2.0.8 — 12 décembre 2026
+
+#### Évolutions
+
+- Agent modeleur : l’agent analyse d’abord le plan ou le croquis, ordonne les opérations selon leurs dépendances et peut revenir à une étape antérieure pour reconstruire dans un autre ordre.
+
+**Téléchargements :** [Forma.Studio_2.0.8_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.8/Forma.Studio_2.0.8_x64-setup.exe)
 
 ---
 
