@@ -2,12 +2,22 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 2.0.5
+## ⬇️ Télécharger la dernière version : Forma Studio 2.0.6
 
-- [Forma.Studio_2.0.5_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.5/Forma.Studio_2.0.5_x64-setup.exe)
+- [Forma.Studio_2.0.6_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.6/Forma.Studio_2.0.6_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 2.0.6 — 12 décembre 2026
+
+#### Évolutions
+
+- Agent IA et pièces symétriques : l’agent « forma3d-modeler » modélise une seule moitié d’une pièce symétrique, la copie avec la copie en miroir puis réunit les deux corps, au lieu de redessiner l’autre moitié.
+
+**Téléchargements :** [Forma.Studio_2.0.6_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.6/Forma.Studio_2.0.6_x64-setup.exe)
 
 ---
 
