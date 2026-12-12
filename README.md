@@ -2,12 +2,26 @@
 
 Téléchargements et nouveautés de chaque version de Forma Studio, de la plus récente à la plus ancienne.
 
-## ⬇️ Télécharger la dernière version : Forma Studio 2.0.1
+## ⬇️ Télécharger la dernière version : Forma Studio 2.0.2
 
-- [Forma.Studio_2.0.1_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.1/Forma.Studio_2.0.1_x64-setup.exe)
+- [Forma.Studio_2.0.2_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.2/Forma.Studio_2.0.2_x64-setup.exe)
 - [Page de la release et notes de version](https://github.com/Postman78000/Forma.3D-Release/releases/latest)
 
 Documentation : [wiki](https://github.com/Postman78000/Forma.3D-Release/wiki)
+
+---
+
+## Forma Studio 2.0.2 — 12 décembre 2026
+
+#### Corrections
+
+- Contour d'une face : les formes 2D reprises d'une face lors d'une demande d'esquisse ne sont plus des lignes de construction ; elles comptent comme profil à extruder, comme toute forme tracée.
+
+#### Évolutions
+
+- Décalage d'un contour de face : quand tous les segments d'un contour repris d'une face sont sélectionnés, le Décalage le traite d'un seul tenant, angles raccordés (un segment seul reste décalé seul).
+
+**Téléchargements :** [Forma.Studio_2.0.2_x64-setup.exe](https://github.com/Postman78000/Forma.3D-Release/releases/download/v2.0.2/Forma.Studio_2.0.2_x64-setup.exe)
 
 ---
 
